@@ -71,4 +71,4 @@ git commit + git push
 
 For complete instructions covering **initial repository setup, DVC configuration, NAS remote setup, dataset/model tracking, team member workflow, `dvc add`, `dvc commit`, `dvc pull`, `dvc push`, and troubleshooting**, refer to the full PDF documentation:
 
-**[📖 Read Full Git + DVC Documentation](./Doc/Data Version Control (DVC) SOP.pdf)**
+**[📖 Read Full Git + DVC Documentation](./Doc/Data_Version_Control_(DVC)_with_Git_SOP.pdf)**
